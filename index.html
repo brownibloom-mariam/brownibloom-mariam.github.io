@@ -1,96 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#211713">
-  <meta name="description" content="Browni Bloom by Mariam — freelance creative services in photo editing, graphic design and AI video content.">
-  <title>Browni Bloom — by Mariam | Creative Freelancer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#17110f;--panel:#211713;--panel2:#2b1e18;--cream:#f5eee6;--muted:#c1aea0;--gold:#d6a66c;--line:rgba(245,238,230,.13);--max:1120px}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif;line-height:1.65}
-    a{color:inherit;text-decoration:none} button{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-    .nav{position:sticky;top:0;z-index:10;background:rgba(23,17,15,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-    .nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:"Playfair Display",serif;font-size:22px;letter-spacing:.2px}.brand span{color:var(--gold)}
-    .links{display:flex;gap:28px;align-items:center;color:var(--muted);font-size:13px}.links a:hover{color:var(--gold)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--gold);background:var(--gold);color:#211713;padding:13px 20px;border-radius:4px;font-weight:700;font-size:13px;transition:.2s}
-    .btn:hover{background:#e7bd8a;transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--cream);border-color:var(--line)}.btn.outline:hover{border-color:var(--gold);color:var(--gold)}
-    .hero{padding:100px 0 90px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:470px;height:470px;border:1px solid rgba(214,166,108,.16);border-radius:50%;right:-120px;top:20px;box-shadow:0 0 0 55px rgba(214,166,108,.025),0 0 0 110px rgba(214,166,108,.018);pointer-events:none}
-    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:10px;font-weight:700}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:70px;align-items:center;position:relative;z-index:1}
-    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500;line-height:1.12;margin:0}h1{font-size:clamp(48px,7vw,82px);max-width:720px;margin:20px 0}h1 em{color:var(--gold);font-style:normal}
-    .lead{color:var(--muted);max-width:590px;font-size:16px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.hero-card{min-height:390px;border:1px solid rgba(214,166,108,.35);background:linear-gradient(145deg,#3a281f,#211713 68%);padding:28px;display:flex;flex-direction:column;justify-content:space-between;position:relative}
-    .hero-card:before{content:"";position:absolute;inset:12px;border:1px solid rgba(214,166,108,.18);pointer-events:none}.monogram{font-family:"Playfair Display",serif;font-size:100px;line-height:1;color:var(--gold);text-align:center;margin:auto}.card-caption{position:relative;color:var(--muted);font-size:11px;letter-spacing:2px;text-transform:uppercase;text-align:center}
-    section{padding:86px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:36px}.section-head h2{font-size:clamp(34px,4vw,48px);margin-top:10px}.section-head p{max-width:390px;color:var(--muted);font-size:13px;margin:0}
-    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}.quote{font-family:"Playfair Display",serif;font-size:28px;line-height:1.35;color:var(--gold);border-left:2px solid var(--gold);padding-left:24px}.about-copy{color:var(--muted);font-size:14px}.about-copy strong{color:var(--cream)}
-    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:var(--panel);border:1px solid var(--line);padding:27px;min-height:220px;transition:.2s}.service:hover{border-color:rgba(214,166,108,.6);transform:translateY(-4px)}.num{color:var(--gold);font-size:11px;letter-spacing:2px}.service h3{font-size:24px;margin:22px 0 12px}.service p{color:var(--muted);font-size:13px;margin:0}
-    .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.work{min-height:240px;background:linear-gradient(145deg,#51392b,#261b16);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.work:nth-child(2){background:linear-gradient(145deg,#433a31,#211713)}.work:nth-child(3){background:linear-gradient(145deg,#5b4634,#241913)}.work:after{content:"";position:absolute;width:170px;height:170px;border:1px solid rgba(245,238,230,.12);border-radius:50%;right:-45px;top:40px;box-shadow:0 0 0 22px rgba(245,238,230,.025),0 0 0 44px rgba(245,238,230,.02)}.work small,.work h3{position:relative;z-index:1}.work small{color:#e6c49e;letter-spacing:2px;text-transform:uppercase;font-size:10px}.work h3{font-size:25px;max-width:220px}
-    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.step{border-top:1px solid var(--gold);padding-top:17px}.step b{font-family:"Playfair Display",serif;color:var(--gold);font-size:25px}.step h3{font-size:19px;margin:12px 0 8px}.step p{font-size:12px;color:var(--muted);margin:0}
-    .contact{background:var(--panel);border:1px solid var(--line);padding:55px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}.contact h2{font-size:clamp(34px,5vw,55px);margin:12px 0}.contact p{color:var(--muted);max-width:550px;font-size:14px}.contact-actions{display:flex;flex-direction:column;gap:10px;min-width:175px}
-    footer{padding:26px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.socials{display:flex;gap:18px}.socials a:hover{color:var(--gold)}
-    @media(max-width:760px){.links{gap:13px}.links a:not(.btn){display:none}.hero{padding:72px 0}.hero-grid,.about-grid{grid-template-columns:1fr;gap:35px}.hero-card{min-height:260px}.monogram{font-size:76px}.section-head{display:block}.section-head p{margin-top:15px}.services,.work-grid{grid-template-columns:1fr}.service{min-height:0}.work{min-height:190px}.process{grid-template-columns:repeat(2,1fr)}.contact{grid-template-columns:1fr;padding:30px}.contact-actions{flex-direction:row;flex-wrap:wrap}.nav-inner{height:66px}.brand{font-size:18px}}
-    @media(max-width:420px){.wrap{width:min(var(--max),calc(100% - 30px))}.process{grid-template-columns:1fr}.hero h1{font-size:47px}.actions .btn{width:100%}}
-  </style>
-</head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#211713">
+<meta name="description" content="Browni Bloom by Mariam — freelance photo editing, data entry, typing and lead generation services.">
+<title>Browni Bloom — by Mariam | Freelance Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#17110f;--panel:#211713;--cream:#f5eee6;--muted:#c1aea0;--gold:#d6a66c;--line:rgba(245,238,230,.13);--max:1100px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}
+.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}.nav{position:sticky;top:0;z-index:5;background:rgba(23,17,15,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:22px "Playfair Display",serif}.brand span,h1 em{color:var(--gold);font-style:normal}.links{display:flex;gap:25px;color:var(--muted);font-size:13px}.links a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#211713;padding:12px 19px;border-radius:4px;font-size:13px;font-weight:700;border:1px solid var(--gold)}.btn.alt{background:transparent;color:var(--cream);border-color:var(--line)}
+.hero{padding:90px 0 82px;background:radial-gradient(circle at 85% 30%,rgba(214,166,108,.12),transparent 32%)}.grid{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}
+.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500;line-height:1.15;margin:0}h1{font-size:clamp(45px,7vw,78px);margin:18px 0}.lead{color:var(--muted);max-width:590px;font-size:15px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.mark{min-height:330px;border:1px solid rgba(214,166,108,.4);background:linear-gradient(145deg,#3a281f,#211713);display:grid;place-items:center;position:relative}.mark:before{content:"";position:absolute;inset:12px;border:1px solid rgba(214,166,108,.2)}.monogram{font:100px "Playfair Display",serif;color:var(--gold)}.mark small{position:absolute;bottom:27px;color:var(--muted);letter-spacing:3px;text-transform:uppercase;font-size:10px}
+section{padding:78px 0;border-top:1px solid var(--line)}.head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:32px}.head h2{font-size:clamp(34px,4vw,46px);margin-top:9px}.head p{max-width:420px;color:var(--muted);font-size:13px;margin:0}
+.about{display:grid;grid-template-columns:.75fr 1.25fr;gap:60px}.quote{font:28px/1.35 "Playfair Display",serif;color:var(--gold);border-left:2px solid var(--gold);padding-left:22px}.copy{font-size:14px;color:var(--muted)}.copy strong{color:var(--cream)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.card{padding:26px;background:var(--panel);border:1px solid var(--line);min-height:190px}.num{font-size:10px;color:var(--gold);letter-spacing:2px}.card h3{font-size:25px;margin:18px 0 9px}.card p{font-size:13px;color:var(--muted);margin:0}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.why article{border-top:1px solid var(--gold);padding:18px 4px}.why h3{font-size:21px;margin:10px 0}.why p{font-size:12px;color:var(--muted);margin:0}
+.contact{padding:45px;background:var(--panel);border:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.contact h2{font-size:clamp(35px,5vw,52px);margin:10px 0}.contact p{color:var(--muted);font-size:14px;max-width:560px}.contact-links{display:flex;flex-direction:column;gap:10px;min-width:170px}
+footer{padding:25px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:700px){.links{gap:12px}.links a:not(.btn){display:none}.grid,.about,.contact{grid-template-columns:1fr;gap:30px}.hero{padding:65px 0}.mark{min-height:230px}.monogram{font-size:75px}.head{display:block}.head p{margin-top:13px}.cards,.why{grid-template-columns:1fr}.contact{padding:28px}.contact-links{flex-direction:row;flex-wrap:wrap}.actions .btn{flex:1}}
+</style></head>
 <body>
-  <header class="nav"><div class="wrap nav-inner">
-    <a class="brand" href="#home">Browni <span>Bloom</span></a>
-    <nav class="links" aria-label="Main navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#contact">Contact</a><a class="btn" href="#contact">Let's Talk</a></nav>
-  </div></header>
-  <main>
-    <section class="hero" id="home"><div class="wrap hero-grid">
-      <div><div class="eyebrow">Creative Freelancer · Bangladesh</div><h1>Thoughtful design.<br><em>Beautiful</em> details.</h1>
-        <p class="lead">Hi, I'm Mariam — a creative freelancer helping people and small brands bring their ideas to life through polished visuals, thoughtful design and engaging digital content.</p>
-        <div class="actions"><a class="btn" href="#work">Explore My Work ↗</a><a class="btn outline" href="#contact">Get in Touch</a></div>
-      </div>
-      <div class="hero-card"><div class="eyebrow">A creative space by Mariam</div><div class="monogram">BB</div><div class="card-caption">Create · Refine · Bloom</div></div>
-    </div></section>
-
-    <section id="about"><div class="wrap about-grid">
-      <div><div class="eyebrow">A little introduction</div><div class="quote">“Every idea deserves to bloom into something beautiful.”</div></div>
-      <div class="about-copy"><h2 style="font-size:38px;color:var(--cream);margin-bottom:20px">Hello, I'm Mariam.</h2>
-        <p>Welcome to <strong>Browni Bloom</strong>, my creative portfolio. I enjoy turning ideas into clear, attractive and memorable visual experiences. My approach combines creativity, attention to detail and a focus on what each project needs.</p>
-        <p>Whether you need a photo polished, a promotional design created or a short-form video concept developed, I'm here to help you present your work with confidence.</p>
-        <p><strong>My promise:</strong> thoughtful communication, careful work and a professional experience from first idea to final delivery.</p>
-      </div>
-    </div></section>
-
-    <section id="services"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">What I can do</div><h2>Services</h2></div><p>Creative support for individuals, creators and growing businesses. Services can be tailored to your project.</p></div>
-      <div class="services">
-        <article class="service"><div class="num">01 / VISUAL EDITING</div><h3>Photo Editing</h3><p>Clean, attractive photo enhancements, color adjustments, retouching and social-ready visuals.</p></article>
-        <article class="service"><div class="num">02 / DESIGN</div><h3>Graphic Design</h3><p>Promotional posters, social media posts, cover graphics and simple brand visuals with a polished look.</p></article>
-        <article class="service"><div class="num">03 / DIGITAL CONTENT</div><h3>Creative Video Content</h3><p>AI-assisted video concepts, visual storytelling and engaging content ideas for social platforms.</p></article>
-      </div>
-    </div></section>
-
-    <section id="work"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">Selected capabilities</div><h2>My Portfolio</h2></div><p>A preview of the creative work I offer. Replace these sample tiles with your own finished projects and images.</p></div>
-      <div class="work-grid">
-        <article class="work"><small>01 · Photo editing</small><h3>Portraits & Visual Retouching</h3></article>
-        <article class="work"><small>02 · Graphic design</small><h3>Posters & Social Media Creatives</h3></article>
-        <article class="work"><small>03 · Video content</small><h3>AI Visual Stories & Reels</h3></article>
-      </div>
-    </div></section>
-
-    <section id="process"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">Simple & collaborative</div><h2>How I Work</h2></div><p>A clear process helps every project move smoothly and keeps expectations aligned.</p></div>
-      <div class="process">
-        <div class="step"><b>01</b><h3>Discuss</h3><p>We talk about your goal, audience, style and deadline.</p></div>
-        <div class="step"><b>02</b><h3>Plan</h3><p>I confirm the scope and creative direction before starting.</p></div>
-        <div class="step"><b>03</b><h3>Create</h3><p>I develop the work and share progress when needed.</p></div>
-        <div class="step"><b>04</b><h3>Deliver</h3><p>You receive the final files in the agreed format.</p></div>
-      </div>
-    </div></section>
-
-    <section id="contact"><div class="wrap"><div class="contact">
-      <div><div class="eyebrow">Have a project in mind?</div><h2>Let's create<br>something lovely.</h2><p>Tell me what you're working on. I'm open to freelance projects, collaborations and creative opportunities.</p></div>
-      <div class="contact-actions"><a class="btn" href="mailto:YOUR-EMAIL@example.com">Email Me ↗</a><a class="btn outline" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a><a class="btn outline" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div>
-    </div></div></section>
-  </main>
-  <footer><div class="wrap foot"><span>© <span id="year"></span> Browni Bloom — by Mariam. All rights reserved.</span><span>Made with care · Personal freelance portfolio</span></div></footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body>
-</html>
+<header class="nav"><div class="wrap navin"><a class="brand" href="#home">Browni <span>Bloom</span></a><nav class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#why">Why Me</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap grid"><div><div class="eyebrow">Freelance Support · by Mariam</div><h1>Reliable work.<br><em>Beautifully</em> delivered.</h1><p class="lead">Hello, I'm Mariam. I help individuals, creators and businesses save time and present their work professionally with careful photo editing, accurate data entry, typing and targeted lead generation.</p><div class="actions"><a class="btn" href="#services">Explore Services ↗</a><a class="btn alt" href="#contact">Hire Me</a></div></div><div class="mark"><div class="monogram">BB</div><small>Organize · Create · Grow</small></div></div></section>
+<section id="about"><div class="wrap about"><div><div class="eyebrow">A little introduction</div><div class="quote">“I believe good work is thoughtful, accurate and delivered with care.”</div></div><div class="copy"><h2 style="font-size:38px;color:var(--cream);margin-bottom:18px">Hello, I'm Mariam.</h2><p>Welcome to <strong>Browni Bloom</strong>, my freelance portfolio. I provide practical digital support to help clients manage everyday tasks and build a polished online presence.</p><p>My services include photo editing, data entry, document typing and lead generation. I value clear communication, attention to detail and on-time delivery.</p><p><strong>My goal:</strong> make your workload lighter while delivering organized, dependable results.</p></div></div></section>
+<section id="services"><div class="wrap"><div class="head"><div><div class="eyebrow">How I can help</div><h2>My Services</h2></div><p>Choose one service or combine several to suit your project. Share your requirements and I'll confirm the scope before starting.</p></div><div class="cards">
+<article class="card"><div class="num">01 / CREATIVE</div><h3>Photo Editing</h3><p>Basic retouching, background cleanup, color and lighting adjustments, image resizing and social-media-ready visuals.</p></article>
+<article class="card"><div class="num">02 / ACCURACY</div><h3>Data Entry</h3><p>Accurate data input, spreadsheet updating, copy-paste tasks, data organization and web research into structured sheets.</p></article>
+<article class="card"><div class="num">03 / DOCUMENTS</div><h3>Typing</h3><p>Document typing, PDF-to-Word retyping, formatting, transcription from clear source material and clean document layout.</p></article>
+<article class="card"><div class="num">04 / RESEARCH</div><h3>Lead Generation</h3><p>Targeted prospect research, business contact list building, company details collection and organized lead spreadsheets.</p></article>
+</div></div></section>
+<section id="why"><div class="wrap"><div class="head"><div><div class="eyebrow">What you can expect</div><h2>Working With Me</h2></div><p>A simple, client-friendly process focused on clarity and dependable delivery.</p></div><div class="why"><article><div class="num">01</div><h3>Attention to Detail</h3><p>I carefully follow instructions and check work for accuracy.</p></article><article><div class="num">02</div><h3>Clear Communication</h3><p>We agree on the task, format and deadline before work begins.</p></article><article><div class="num">03</div><h3>Organized Delivery</h3><p>Files are prepared neatly in the agreed format and structure.</p></article></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">Let's work together</div><h2>Have a task in mind?</h2><p>Send me a message with the service you need, your instructions and your deadline. I'll get back to you to discuss the details.</p></div><div class="contact-links"><a class="btn" href="mailto:brownibloom@gmail.com">Email Me ↗</a><a class="btn alt" href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a><a class="btn alt" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div></div></div></section>
+</main><footer><div class="wrap foot"><span>© <span id="year"></span> Browni Bloom — by Mariam</span><span>Freelance Photo Editing · Data Entry · Typing · Lead Generation</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
